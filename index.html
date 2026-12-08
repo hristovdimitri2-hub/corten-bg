@@ -59,18 +59,6 @@
   .hint{font-size:12.5px; color:var(--muted); margin:10px 0 0;}
   .err{color:#e7000b; font-size:13px; margin:8px 0 0; display:none;}
   @media (prefers-color-scheme: dark){ .err{color:#ff6467;} }
-  .reply{display:none; background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:20px 18px; margin:0 0 36px;}
-  .reply.open{display:block;}
-  .reply h2{margin:0 0 4px;}
-  .ok{display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:#009689; margin:0 0 12px;}
-  @media (prefers-color-scheme: dark){ .ok{color:#00bba7;} }
-  dl{margin:16px 0 0; display:grid; grid-template-columns:1fr; gap:0;}
-  .row{display:flex; justify-content:space-between; gap:16px; padding:10px 0; border-top:1px solid var(--border); font-size:14.5px;}
-  .row dt{color:var(--muted); margin:0; flex:0 0 auto;}
-  .row dd{margin:0; text-align:right; font-weight:600;}
-  .row dd a{color:var(--text);}
-  .actions{display:grid; gap:10px; margin:18px 0 0;}
-  @media (min-width:560px){ .actions{grid-template-columns:1fr 1fr;} }
   .about{border-top:1px solid var(--border); padding:28px 0 40px;}
   .about p{font-size:15px; color:var(--muted); margin:0 0 12px; max-width:60ch;}
   footer{border-top:1px solid var(--border); padding:22px 0 36px; font-size:13px; color:var(--muted);}
@@ -134,24 +122,6 @@
     </form>
   </section>
 
-  <section class="reply" id="reply" aria-live="polite">
-    <p class="ok">Запитването е готово</p>
-    <h2 id="replyTitle">Благодарим!</h2>
-    <p class="sub" id="replySub">Ето данните на Corten BG. Натиснете бутона, за да ни изпратите запитването в WhatsApp — отговаряме в работно време.</p>
-    <dl>
-      <div class="row"><dt>Фирма</dt><dd>Corten BG</dd></div>
-      <div class="row"><dt>Телефон</dt><dd><a href="tel:+359896203025">089 620 3025</a></dd></div>
-      <div class="row"><dt>Работно време</dt><dd>пн–пт, 9:00–17:00</dd></div>
-      <div class="row"><dt>Адрес</dt><dd>гр. Димитровград 6400</dd></div>
-      <div class="row"><dt>Обслужваме</dt><dd>Хасково и областта</dd></div>
-    </dl>
-    <div class="actions">
-      <button type="button" id="waBtn">Изпрати в WhatsApp</button>
-      <a class="tel" style="text-align:center;font-weight:600;text-decoration:none;min-height:48px;padding:13px 18px" href="tel:+359896203025">Обади се сега</a>
-    </div>
-    <p class="hint">Ако WhatsApp не се отвори, запазете номера 089 620 3025 и ни пишете.</p>
-  </section>
-
   <section class="about">
     <h2>За фирмата</h2>
     <p>Corten BG доставя и изработва метални изделия и конструкции: навеси и малки халета, врати, огради и парапети, изделия от неръждаема и черна стомана.</p>
@@ -161,16 +131,13 @@
 </main>
 
 <footer>
-  <div class="wrap">Corten BG · гр. Димитровград 6400 · тел. <a href="tel:+359896203025" style="color:inherit">089 620 3025</a> · пн–пт 9:00–17:00</div>
+  <div class="wrap">Corten BG · кв. Раковски, 6400 Димитровград · тел. <a href="tel:+359896203025" style="color:inherit">089 620 3025</a> · пн–пт 9:00–17:00</div>
 </footer>
 
 <script>
 (function(){
   var form = document.getElementById('leadForm');
   var err = document.getElementById('err');
-  var reply = document.getElementById('reply');
-  var waBtn = document.getElementById('waBtn');
-  var replyTitle = document.getElementById('replyTitle');
   var lastText = '';
 
   function buildText(){
@@ -196,18 +163,12 @@
     }
     err.style.display = 'none';
     lastText = buildText();
-    replyTitle.textContent = 'Благодарим, ' + name + '!';
-    reply.classList.add('open');
-    document.getElementById('formCard').style.display = 'none';
-    reply.scrollIntoView({behavior:'smooth', block:'start'});
     try {
       window.open('https://wa.me/359896203025?text=' + encodeURIComponent(lastText), '_blank');
     } catch(_) {}
-  });
-
-  waBtn.addEventListener('click', function(){
-    if (!lastText) lastText = buildText();
-    window.open('https://wa.me/359896203025?text=' + encodeURIComponent(lastText), '_blank');
+    setTimeout(function(){
+      window.location.href = 'blagodarim/index.html';
+    }, 350);
   });
 })();
 </script>
