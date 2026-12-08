@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Corten BG — метални врати, огради и конструкции</title>
-<meta name="description" content="Corten BG — изработка по поръчка на метални врати, огради, парапети, навеси и малки халета от кортенова, неръждаема и черна стомана. Димитровград, област Хасково. Тел. 089 620 3025">
+<title>Corten BG — вносител на кортенова стомана, термопанели и профили</title>
+<meta name="description" content="Corten BG — вносител на стомана Кортен, термопанели с покритие Кортен, всички видове профили, ламарина и заваръчна тел за заваряване на Corten. Изработка на метални врати, огради, парапети и навеси. Димитровград, област Хасково.">
 <style>
   :root{
     --bg:#fafafa; --surface:#ffffff; --text:#0a0a0a; --muted:#636363; --border:#e5e5e5;
@@ -24,23 +24,46 @@
     font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased;
   }
   .wrap{max-width:760px; margin:0 auto; padding:0 18px; width:100%;}
+  img{max-width:100%; display:block;}
   header{padding:18px 0; border-bottom:1px solid var(--border);}
   .head-row{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
   .logo{font-weight:700; font-size:17px; letter-spacing:-0.01em;}
   .logo span{font-weight:400; color:var(--muted);}
   .tel{color:var(--text); text-decoration:none; font-weight:600; font-variant-numeric:tabular-nums; padding:8px 12px; border:1px solid var(--border); border-radius:0.5rem; display:inline-block; min-height:40px; line-height:22px;}
   .tel:hover{background:var(--soft);}
-  .hero{padding:44px 0 30px;}
+
+  .hero{padding:40px 0 0;}
   .kicker{font-size:13px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin:0 0 12px;}
   h1{font-size:30px; line-height:1.2; font-weight:700; letter-spacing:-0.02em; margin:0 0 14px;}
-  .lead{font-size:17px; color:var(--muted); margin:0 0 22px; max-width:52ch;}
-  .services{display:grid; grid-template-columns:1fr; gap:10px; padding:0 0 34px;}
+  .lead{font-size:17px; color:var(--muted); margin:0 0 24px; max-width:54ch;}
+  .hero-img{border-radius:0.625rem; overflow:hidden; border:1px solid var(--border); margin:0 0 10px;}
+  .hero-img img{width:100%; height:min(52vw,300px); object-fit:cover;}
+  .credit{font-size:12px; color:var(--muted); margin:0 0 28px;}
+
+  h2.section{font-size:22px; line-height:1.25; font-weight:700; letter-spacing:-0.01em; margin:34px 0 8px;}
+  .section-sub{font-size:15px; color:var(--muted); margin:0 0 18px; max-width:58ch;}
+
+  .import-grid{display:grid; grid-template-columns:1fr; gap:12px; margin:0 0 22px;}
+  @media (min-width:600px){ .import-grid{grid-template-columns:1fr 1fr;} }
+  .import{background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:16px;}
+  .import h3{margin:0 0 6px; font-size:16px; font-weight:600;}
+  .import p{margin:0; font-size:14.5px; color:var(--muted);}
+  .import .tag{display:inline-block; font-size:11px; font-weight:700; letter-spacing:0.07em; text-transform:uppercase; color:var(--muted); border:1px solid var(--border); border-radius:0.375rem; padding:2px 7px; margin:0 0 9px;}
+
+  .gallery{display:grid; grid-template-columns:1fr; gap:10px; margin:0 0 12px;}
+  @media (min-width:560px){ .gallery{grid-template-columns:1fr 1fr;} }
+  .shot{margin:0; border:1px solid var(--border); border-radius:0.625rem; overflow:hidden; background:var(--surface);}
+  .shot img{width:100%; height:190px; object-fit:cover;}
+  .shot figcaption{font-size:12.5px; color:var(--muted); padding:9px 11px; border-top:1px solid var(--border);}
+
+  .services{display:grid; grid-template-columns:1fr; gap:10px; margin:0 0 8px;}
   @media (min-width:560px){ .services{grid-template-columns:1fr 1fr;} }
   .service{background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:14px 16px;}
   .service h3{margin:0 0 4px; font-size:15px; font-weight:600;}
   .service p{margin:0; font-size:14px; color:var(--muted);}
-  .form-card{background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:20px 18px; margin:0 0 36px;}
-  h2{font-size:20px; font-weight:700; letter-spacing:-0.01em; margin:0 0 6px;}
+
+  .form-card{background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:20px 18px; margin:34px 0 36px;}
+  .form-card h2{margin:0 0 6px; font-size:20px; font-weight:700; letter-spacing:-0.01em;}
   .sub{font-size:14px; color:var(--muted); margin:0 0 18px;}
   label{display:block; font-size:13px; font-weight:600; margin:0 0 6px;}
   .field{margin:0 0 14px;}
@@ -55,12 +78,10 @@
     border:1px solid var(--btn); background:var(--btn); color:var(--btn-text); padding:13px 18px;
     min-height:48px; width:100%;
   }
-  button:hover{opacity:0.9;}
   .hint{font-size:12.5px; color:var(--muted); margin:10px 0 0;}
   .err{color:#e7000b; font-size:13px; margin:8px 0 0; display:none;}
   @media (prefers-color-scheme: dark){ .err{color:#ff6467;} }
-  .about{border-top:1px solid var(--border); padding:28px 0 40px;}
-  .about p{font-size:15px; color:var(--muted); margin:0 0 12px; max-width:60ch;}
+
   footer{border-top:1px solid var(--border); padding:22px 0 36px; font-size:13px; color:var(--muted);}
 </style>
 </head>
@@ -77,16 +98,77 @@
 
   <section class="hero">
     <p class="kicker">Димитровград · област Хасково</p>
-    <h1>Метални врати, огради и конструкции по поръчка</h1>
-    <p class="lead">Изработваме от кортенова стомана с директен внос от Испания, неръждаема (инокс) и черна стомана. Оставете данните си — веднага ще получите нашите координати.</p>
+    <h1>Вносител на кортенова стомана и термопанели с покритие Кортен</h1>
+    <p class="lead">Доставяме кортенова стомана, термопанели, всички видове профили, ламарина и заваръчна тел за Corten. Изработваме и метални врати, огради, парапети и навеси по поръчка.</p>
+    <figure class="hero-img">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Corten-Stahl-Plattenfassade.jpg" alt="Фасада, облицована с плочи от кортенова стомана">
+    </figure>
+    <p class="credit">Примерна снимка на кортенова фасадна облицовка. Източник: Wikimedia Commons, CC BY-SA.</p>
   </section>
 
-  <section class="services">
+  <h2 class="section">Какво внасяме</h2>
+  <p class="section-sub">Пълна гама кортенови материали — от листа до заваръчния консуматив.</p>
+
+  <div class="import-grid">
+    <div class="import">
+      <span class="tag">Материал</span>
+      <h3>Стомана Кортен</h3>
+      <p>Кортенова стомана в листове и рулони за фасади, огради, скулптури и конструкции.</p>
+    </div>
+    <div class="import">
+      <span class="tag">Облицовка</span>
+      <h3>Термопанели с покритие Кортен</h3>
+      <p>Сандвич панели с външна кора от кортенова стомана — за фасади и покриви с изолация.</p>
+    </div>
+    <div class="import">
+      <span class="tag">Профили</span>
+      <h3>Всички видове профили</h3>
+      <p>Гредови, колонни, ъглови и кутиеобразни профили от кортенова стомана.</p>
+    </div>
+    <div class="import">
+      <span class="tag">Ламарина</span>
+      <h3>Ламарина Кортен</h3>
+      <p>Ламарина в различни дебелини за лазерно рязане, огъване и изработка по чертеж.</p>
+    </div>
+    <div class="import" style="grid-column:1/-1;">
+      <span class="tag">Консуматив</span>
+      <h3>Заваръчна тел за стомана Кортен</h3>
+      <p>Заваръчна тел, съобразена със състава на кортеновата стомана, за да издържа заваръчният шев на атмосферни влияния и да не ръждясва различно от основния метал.</p>
+    </div>
+  </div>
+
+  <h2 class="section">Как изглежда кортенът</h2>
+  <p class="section-sub">Кортеновата стомана образува собствена защитна патина — затова цветът ѝ се променя с времето, а не изисква боя.</p>
+
+  <div class="gallery">
+    <figure class="shot">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/The_Canadian_Canoe_Museum%2C_Peterborough%2C_Ontario_%28exterior%29.jpg/1280px-The_Canadian_Canoe_Museum%2C_Peterborough%2C_Ontario_%28exterior%29.jpg" alt="Сграда с фасадна облицовка от кортенова стомана">
+      <figcaption>Фасадна облицовка от кортенови панели.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Bibliotheek_Zonnebeke.jpg/1280px-Bibliotheek_Zonnebeke.jpg" alt="Кортенова облицовка на сграда">
+      <figcaption>Кортен върху фасада — патината се развива с годините.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Troy_Museum_0002.jpg/1280px-Troy_Museum_0002.jpg" alt="Кортенови панели по фасада">
+      <figcaption>Панели от кортенова стомана по голяма фасада.</figcaption>
+    </figure>
+    <figure class="shot">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Corten-Stahl-Plattenfassade.jpg" alt="Плочи от кортенова стомана, близък план">
+      <figcaption>Плочи от кортенова стомана — близък план.</figcaption>
+    </figure>
+  </div>
+  <p class="credit">Снимки: Wikimedia Commons, CC BY-SA / CC0. Показани са като пример за материала, не като наши обекти.</p>
+
+  <h2 class="section">Изработка по поръчка</h2>
+  <p class="section-sub">Освен внос, изработваме и готови изделия от кортенова, неръждаема и черна стомана.</p>
+
+  <div class="services">
     <div class="service"><h3>Врати</h3><p>Метални врати за двор, вход и гараж по индивидуален размер.</p></div>
     <div class="service"><h3>Огради и парапети</h3><p>Кортенови и инокс огради, парапети и декоративни пана.</p></div>
     <div class="service"><h3>Навеси и малки халета</h3><p>Конструкции, навеси и малки халета от кортенови профили и панели.</p></div>
-    <div class="service"><h3>Кортенова стомана</h3><p>Профили, ламарина и термопанели с покритие от Кортен.</p></div>
-  </section>
+    <div class="service"><h3>Изделия от инокс</h3><p>Неръждаема стомана за кухни, парапети и детайли по чертеж.</p></div>
+  </div>
 
   <section class="form-card" id="formCard">
     <h2>Заявете оферта</h2>
@@ -104,28 +186,25 @@
         <label for="topic">Интересува ме</label>
         <select id="topic" name="topic" required>
           <option value="">Изберете…</option>
+          <option>Термопанели с покритие Кортен</option>
+          <option>Кортенова стомана (листове)</option>
+          <option>Профили от Кортен</option>
+          <option>Ламарина Кортен</option>
+          <option>Заваръчна тел за Кортен</option>
           <option>Метални врати</option>
           <option>Ограда или парапет</option>
           <option>Навес или малко хале</option>
-          <option>Кортенова стомана (материал)</option>
-          <option>Изделия от инокс</option>
           <option>Друго</option>
         </select>
       </div>
       <div class="field">
         <label for="msg">Размери и подробности <span style="font-weight:400;color:var(--muted)">(по желание)</span></label>
-        <textarea id="msg" name="msg" placeholder="Например: дворна врата 3,5 м, две крила, кортен"></textarea>
+        <textarea id="msg" name="msg" placeholder="Например: 40 м² термопанел Кортен, дебелина 100 мм"></textarea>
       </div>
       <button type="submit">Изпрати запитване</button>
       <p class="err" id="err">Моля, попълнете име и телефон.</p>
       <p class="hint">Данните се изпращат директно на телефона ни в WhatsApp. Нищо не се запазва на тази страница.</p>
     </form>
-  </section>
-
-  <section class="about">
-    <h2>За фирмата</h2>
-    <p>Corten BG доставя и изработва метални изделия и конструкции: навеси и малки халета, врати, огради и парапети, изделия от неръждаема и черна стомана.</p>
-    <p>Предлагаме директен внос на кортенова стомана от Испания — профили, ламарина и термопанели с покритие от Кортен.</p>
   </section>
 
 </main>
@@ -138,20 +217,6 @@
 (function(){
   var form = document.getElementById('leadForm');
   var err = document.getElementById('err');
-  var lastText = '';
-
-  function buildText(){
-    var name = (document.getElementById('name').value || '').trim();
-    var phone = (document.getElementById('phone').value || '').trim();
-    var topic = document.getElementById('topic').value;
-    var msg = (document.getElementById('msg').value || '').trim();
-    var t = 'Запитване от сайта на Corten BG';
-    if (name) t += '\nИме: ' + name;
-    if (phone) t += '\nТелефон: ' + phone;
-    if (topic) t += '\nИнтересува ме: ' + topic;
-    if (msg) t += '\nПодробности: ' + msg;
-    return t;
-  }
 
   form.addEventListener('submit', function(e){
     e.preventDefault();
@@ -162,9 +227,17 @@
       return;
     }
     err.style.display = 'none';
-    lastText = buildText();
+
+    var topic = document.getElementById('topic').value;
+    var msg = (document.getElementById('msg').value || '').trim();
+    var t = 'Запитване от сайта на Corten BG';
+    t += '\nИме: ' + name;
+    t += '\nТелефон: ' + phone;
+    if (topic) t += '\nИнтересува ме: ' + topic;
+    if (msg) t += '\nПодробности: ' + msg;
+
     try {
-      window.open('https://wa.me/359896203025?text=' + encodeURIComponent(lastText), '_blank');
+      window.open('https://wa.me/359896203025?text=' + encodeURIComponent(t), '_blank');
     } catch(_) {}
     setTimeout(function(){
       window.location.href = 'blagodarim/index.html';
