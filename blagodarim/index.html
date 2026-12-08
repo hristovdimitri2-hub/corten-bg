@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Благодарим — Corten BG</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--bg:#fafafa;--surface:#ffffff;--text:#0a0a0a;--muted:#636363;--border:#e5e5e5;--soft:#f4f4f4;}
+  @media (prefers-color-scheme: dark){
+    :root{--bg:#0a0a0a;--surface:#171717;--text:#fafafa;--muted:#a1a1a1;--border:rgba(255,255,255,0.10);--soft:#1c1c1c;}
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg);color:var(--text);
+    font-family:Figtree, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:640px;margin:0 auto;padding:0 18px;width:100%;}
+  header{padding:18px 0;border-bottom:1px solid var(--border);}
+  .logo{font-weight:700;font-size:17px;}
+  .logo span{font-weight:400;color:var(--muted);}
+  main{padding:44px 0 40px;}
+  .ok{display:inline-block;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:#009689;margin:0 0 14px;}
+  @media (prefers-color-scheme: dark){.ok{color:#00bba7;}}
+  h1{font-size:28px;line-height:1.25;font-weight:700;letter-spacing:-0.02em;margin:0 0 14px;}
+  .lead{font-size:17px;color:var(--muted);margin:0 0 26px;max-width:52ch;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:0.625rem;padding:20px 18px;margin:0 0 24px;}
+  h2{font-size:16px;font-weight:600;margin:0 0 12px;}
+  .row{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-top:1px solid var(--border);font-size:15px;}
+  .row:first-of-type{border-top:0;}
+  .row dt{color:var(--muted);margin:0;}
+  .row dd{margin:0;text-align:right;font-weight:600;}
+  .row dd a{color:var(--text);text-decoration:none;}
+  .actions{display:grid;gap:10px;}
+  @media (min-width:560px){.actions{grid-template-columns:1fr 1fr;}}
+  a.btn{
+    display:block;text-align:center;text-decoration:none;font-weight:600;font-size:16px;
+    padding:13px 18px;border-radius:0.5rem;min-height:48px;line-height:22px;
+    background:var(--text);color:var(--bg);border:1px solid var(--text);
+  }
+  a.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--border);}
+  a.btn:focus{outline:2px solid var(--text);outline-offset:2px;}
+  .hint{font-size:13px;color:var(--muted);margin:16px 0 0;}
+  footer{border-top:1px solid var(--border);padding:22px 0 36px;font-size:13px;color:var(--muted);}
+</style>
+</head>
+<body>
+<header><div class="wrap"><div class="logo">CORTEN <span>BG</span></div></div></header>
+<main class="wrap">
+  <p class="ok">Запитването е при нас</p>
+  <h1>Благодарим! Ще се свържем с вас.</h1>
+  <p class="lead">Ето данните на Corten BG, ако искате да се чуем веднага. Отговаряме в работно време.</p>
+
+  <div class="card">
+    <h2>Данни за връзка</h2>
+    <dl style="margin:0;">
+      <div class="row"><dt>Фирма</dt><dd>Corten BG</dd></div>
+      <div class="row"><dt>Телефон</dt><dd><a href="tel:+359896203025">089 620 3025</a></dd></div>
+      <div class="row"><dt>Работно време</dt><dd>пн–пт, 9:00–17:00</dd></div>
+      <div class="row"><dt>Адрес</dt><dd>кв. Раковски, 6400 Димитровград</dd></div>
+      <div class="row"><dt>Обслужваме</dt><dd>Димитровград и област Хасково</dd></div>
+    </dl>
+  </div>
+
+  <div class="actions">
+    <a class="btn" href="tel:+359896203025">Обади се сега</a>
+    <a class="btn ghost" href="https://wa.me/359896203025">Пиши в WhatsApp</a>
+  </div>
+
+  <p class="hint">Ако вече сте ни писали в WhatsApp, отговорът идва оттам. Нищо повече не е нужно да правите.</p>
+</main>
+<footer><div class="wrap">Corten BG · кв. Раковски, 6400 Димитровград · тел. <a href="tel:+359896203025" style="color:inherit">089 620 3025</a></div></footer>
+</body>
+</html>
