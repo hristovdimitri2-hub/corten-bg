@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corten BG — метални врати, огради и конструкции</title>
+<meta name="description" content="Corten BG — изработка по поръчка на метални врати, огради, парапети, навеси и малки халета от кортенова, неръждаема и черна стомана. Димитровград, област Хасково. Тел. 089 620 3025">
+<style>
+  :root{
+    --bg:#fafafa; --surface:#ffffff; --text:#0a0a0a; --muted:#636363; --border:#e5e5e5;
+    --field:#ffffff; --btn:#0a0a0a; --btn-text:#fafafa; --soft:#f4f4f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0a0a0a; --surface:#171717; --text:#fafafa; --muted:#a1a1a1; --border:rgba(255,255,255,0.10);
+      --field:#1f1f1f; --btn:#fafafa; --btn-text:#0a0a0a; --soft:#1c1c1c;
+    }
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:Figtree, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px; margin:0 auto; padding:0 18px; width:100%;}
+  header{padding:18px 0; border-bottom:1px solid var(--border);}
+  .head-row{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;}
+  .logo{font-weight:700; font-size:17px; letter-spacing:-0.01em;}
+  .logo span{font-weight:400; color:var(--muted);}
+  .tel{color:var(--text); text-decoration:none; font-weight:600; font-variant-numeric:tabular-nums; padding:8px 12px; border:1px solid var(--border); border-radius:0.5rem; display:inline-block; min-height:40px; line-height:22px;}
+  .tel:hover{background:var(--soft);}
+  .hero{padding:44px 0 30px;}
+  .kicker{font-size:13px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); margin:0 0 12px;}
+  h1{font-size:30px; line-height:1.2; font-weight:700; letter-spacing:-0.02em; margin:0 0 14px;}
+  .lead{font-size:17px; color:var(--muted); margin:0 0 22px; max-width:52ch;}
+  .services{display:grid; grid-template-columns:1fr; gap:10px; padding:0 0 34px;}
+  @media (min-width:560px){ .services{grid-template-columns:1fr 1fr;} }
+  .service{background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:14px 16px;}
+  .service h3{margin:0 0 4px; font-size:15px; font-weight:600;}
+  .service p{margin:0; font-size:14px; color:var(--muted);}
+  .form-card{background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:20px 18px; margin:0 0 36px;}
+  h2{font-size:20px; font-weight:700; letter-spacing:-0.01em; margin:0 0 6px;}
+  .sub{font-size:14px; color:var(--muted); margin:0 0 18px;}
+  label{display:block; font-size:13px; font-weight:600; margin:0 0 6px;}
+  .field{margin:0 0 14px;}
+  input,select,textarea{
+    width:100%; font-family:inherit; font-size:16px; color:var(--text); background:var(--field);
+    border:1px solid var(--border); border-radius:0.5rem; padding:11px 12px; min-height:44px;
+  }
+  textarea{min-height:88px; resize:vertical;}
+  input:focus,select:focus,textarea:focus,button:focus,a:focus{outline:2px solid var(--text); outline-offset:2px;}
+  button{
+    font-family:inherit; font-size:16px; font-weight:600; border-radius:0.5rem; cursor:pointer;
+    border:1px solid var(--btn); background:var(--btn); color:var(--btn-text); padding:13px 18px;
+    min-height:48px; width:100%;
+  }
+  button:hover{opacity:0.9;}
+  .hint{font-size:12.5px; color:var(--muted); margin:10px 0 0;}
+  .err{color:#e7000b; font-size:13px; margin:8px 0 0; display:none;}
+  @media (prefers-color-scheme: dark){ .err{color:#ff6467;} }
+  .reply{display:none; background:var(--surface); border:1px solid var(--border); border-radius:0.625rem; padding:20px 18px; margin:0 0 36px;}
+  .reply.open{display:block;}
+  .reply h2{margin:0 0 4px;}
+  .ok{display:inline-block; font-size:12px; font-weight:600; letter-spacing:0.04em; text-transform:uppercase; color:#009689; margin:0 0 12px;}
+  @media (prefers-color-scheme: dark){ .ok{color:#00bba7;} }
+  dl{margin:16px 0 0; display:grid; grid-template-columns:1fr; gap:0;}
+  .row{display:flex; justify-content:space-between; gap:16px; padding:10px 0; border-top:1px solid var(--border); font-size:14.5px;}
+  .row dt{color:var(--muted); margin:0; flex:0 0 auto;}
+  .row dd{margin:0; text-align:right; font-weight:600;}
+  .row dd a{color:var(--text);}
+  .actions{display:grid; gap:10px; margin:18px 0 0;}
+  @media (min-width:560px){ .actions{grid-template-columns:1fr 1fr;} }
+  .about{border-top:1px solid var(--border); padding:28px 0 40px;}
+  .about p{font-size:15px; color:var(--muted); margin:0 0 12px; max-width:60ch;}
+  footer{border-top:1px solid var(--border); padding:22px 0 36px; font-size:13px; color:var(--muted);}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head-row">
+    <div class="logo">CORTEN <span>BG</span></div>
+    <a class="tel" href="tel:+359896203025">089 620 3025</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <p class="kicker">Димитровград · област Хасково</p>
+    <h1>Метални врати, огради и конструкции по поръчка</h1>
+    <p class="lead">Изработваме от кортенова стомана с директен внос от Испания, неръждаема (инокс) и черна стомана. Оставете данните си — веднага ще получите нашите координати.</p>
+  </section>
+
+  <section class="services">
+    <div class="service"><h3>Врати</h3><p>Метални врати за двор, вход и гараж по индивидуален размер.</p></div>
+    <div class="service"><h3>Огради и парапети</h3><p>Кортенови и инокс огради, парапети и декоративни пана.</p></div>
+    <div class="service"><h3>Навеси и малки халета</h3><p>Конструкции, навеси и малки халета от кортенови профили и панели.</p></div>
+    <div class="service"><h3>Кортенова стомана</h3><p>Профили, ламарина и термопанели с покритие от Кортен.</p></div>
+  </section>
+
+  <section class="form-card" id="formCard">
+    <h2>Заявете оферта</h2>
+    <p class="sub">Попълнете трите полета — веднага получавате данните ни за връзка.</p>
+    <form id="leadForm" novalidate>
+      <div class="field">
+        <label for="name">Име</label>
+        <input id="name" name="name" type="text" autocomplete="name" required placeholder="Вашето име">
+      </div>
+      <div class="field">
+        <label for="phone">Телефон</label>
+        <input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="08xx xxx xxx" inputmode="tel">
+      </div>
+      <div class="field">
+        <label for="topic">Интересува ме</label>
+        <select id="topic" name="topic" required>
+          <option value="">Изберете…</option>
+          <option>Метални врати</option>
+          <option>Ограда или парапет</option>
+          <option>Навес или малко хале</option>
+          <option>Кортенова стомана (материал)</option>
+          <option>Изделия от инокс</option>
+          <option>Друго</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="msg">Размери и подробности <span style="font-weight:400;color:var(--muted)">(по желание)</span></label>
+        <textarea id="msg" name="msg" placeholder="Например: дворна врата 3,5 м, две крила, кортен"></textarea>
+      </div>
+      <button type="submit">Изпрати запитване</button>
+      <p class="err" id="err">Моля, попълнете име и телефон.</p>
+      <p class="hint">Данните се изпращат директно на телефона ни в WhatsApp. Нищо не се запазва на тази страница.</p>
+    </form>
+  </section>
+
+  <section class="reply" id="reply" aria-live="polite">
+    <p class="ok">Запитването е готово</p>
+    <h2 id="replyTitle">Благодарим!</h2>
+    <p class="sub" id="replySub">Ето данните на Corten BG. Натиснете бутона, за да ни изпратите запитването в WhatsApp — отговаряме в работно време.</p>
+    <dl>
+      <div class="row"><dt>Фирма</dt><dd>Corten BG</dd></div>
+      <div class="row"><dt>Телефон</dt><dd><a href="tel:+359896203025">089 620 3025</a></dd></div>
+      <div class="row"><dt>Работно време</dt><dd>пн–пт, 9:00–17:00</dd></div>
+      <div class="row"><dt>Адрес</dt><dd>гр. Димитровград 6400</dd></div>
+      <div class="row"><dt>Обслужваме</dt><dd>Хасково и областта</dd></div>
+    </dl>
+    <div class="actions">
+      <button type="button" id="waBtn">Изпрати в WhatsApp</button>
+      <a class="tel" style="text-align:center;font-weight:600;text-decoration:none;min-height:48px;padding:13px 18px" href="tel:+359896203025">Обади се сега</a>
+    </div>
+    <p class="hint">Ако WhatsApp не се отвори, запазете номера 089 620 3025 и ни пишете.</p>
+  </section>
+
+  <section class="about">
+    <h2>За фирмата</h2>
+    <p>Corten BG доставя и изработва метални изделия и конструкции: навеси и малки халета, врати, огради и парапети, изделия от неръждаема и черна стомана.</p>
+    <p>Предлагаме директен внос на кортенова стомана от Испания — профили, ламарина и термопанели с покритие от Кортен.</p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">Corten BG · гр. Димитровград 6400 · тел. <a href="tel:+359896203025" style="color:inherit">089 620 3025</a> · пн–пт 9:00–17:00</div>
+</footer>
+
+<script>
+(function(){
+  var form = document.getElementById('leadForm');
+  var err = document.getElementById('err');
+  var reply = document.getElementById('reply');
+  var waBtn = document.getElementById('waBtn');
+  var replyTitle = document.getElementById('replyTitle');
+  var lastText = '';
+
+  function buildText(){
+    var name = (document.getElementById('name').value || '').trim();
+    var phone = (document.getElementById('phone').value || '').trim();
+    var topic = document.getElementById('topic').value;
+    var msg = (document.getElementById('msg').value || '').trim();
+    var t = 'Запитване от сайта на Corten BG';
+    if (name) t += '\nИме: ' + name;
+    if (phone) t += '\nТелефон: ' + phone;
+    if (topic) t += '\nИнтересува ме: ' + topic;
+    if (msg) t += '\nПодробности: ' + msg;
+    return t;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = (document.getElementById('name').value || '').trim();
+    var phone = (document.getElementById('phone').value || '').trim();
+    if (!name || !phone || phone.replace(/[^0-9]/g,'').length < 6){
+      err.style.display = 'block';
+      return;
+    }
+    err.style.display = 'none';
+    lastText = buildText();
+    replyTitle.textContent = 'Благодарим, ' + name + '!';
+    reply.classList.add('open');
+    document.getElementById('formCard').style.display = 'none';
+    reply.scrollIntoView({behavior:'smooth', block:'start'});
+    try {
+      window.open('https://wa.me/359896203025?text=' + encodeURIComponent(lastText), '_blank');
+    } catch(_) {}
+  });
+
+  waBtn.addEventListener('click', function(){
+    if (!lastText) lastText = buildText();
+    window.open('https://wa.me/359896203025?text=' + encodeURIComponent(lastText), '_blank');
+  });
+})();
+</script>
+</body>
+</html>
